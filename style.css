@@ -1,0 +1,20 @@
+body{
+    background-color: pink;
+}
+
+
+
+
+
+/* tab screen */
+@media screen and (max-width:720px) {
+    body{
+        background-color: rgb(11, 75, 75);
+    }
+}
+/* mobile screen */
+@media screen and (max-width:530px){
+    body{
+        background-color: beige;
+    }
+}
